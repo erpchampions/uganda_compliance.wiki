@@ -1,1 +1,1 @@
-Welcome to the uganda_compliance wiki! This guide is designed to help businesses using ERPNext in Uganda achieve seamless compliance with local regulatory requirements, starting with the Electronic Fiscal Receipting and Invoicing Solution (EFRIS).
+Welcome to the **uganda_compliance** wiki! This guide is designed to help businesses using ERPNext in Uganda achieve seamless compliance with local regulatory requirements, starting with the **Electronic Fiscal Receipting and Invoicing Solution (EFRIS)**. In the future, we will add modules like Income Tax.
