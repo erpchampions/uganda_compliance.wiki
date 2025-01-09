@@ -93,13 +93,14 @@ Follow these quick steps to configure your ERPNext instance with the Uganda Comp
 - Sale item above from your EFRIS Warehouse - submission of Sales Invoice auto-creates E Invoice in EFRIS  
 - EFRIS Sales Invoice can be printed with print format "EFRIS Sales Invoice".
 
-## ** How To Create Items **
+### **How To Create Items**
 ![single_uom_item](https://github.com/user-attachments/assets/42bcfe32-dc0a-4477-8bf8-1f3c95dca7d4)
-## ** Stocking In via Purchase Receipt - Local Purchase **
+### **Stocking In via Purchase Receipt - Local Purchase **
 ![Purchase_receipting](https://github.com/user-attachments/assets/ac87009f-73df-4229-b229-8a2d2cca98c2)
-## ** Stocking In using a Stock Transfer from a Purchase Receipt **
+### **Stocking In using a Stock Transfer from a Purchase Receipt**
 ![stock_transfer-stockin](https://github.com/user-attachments/assets/03389dfa-b9ac-47ce-be29-79da4d1eb173)
-
+### **Creating a Sales Invoice**
+![sales_invoice2](https://github.com/user-attachments/assets/2a25acde-2c03-4bd9-9cc9-e886cc9ef20a)
 ### **7. Monitor EFRIS Logs**
 
 - View all requests/responses in the E Invoicing Request Log table  
