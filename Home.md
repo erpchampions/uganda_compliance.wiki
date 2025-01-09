@@ -94,6 +94,8 @@ Follow these quick steps to configure your ERPNext instance with the Uganda Comp
 - EFRIS Sales Invoice can be printed with print format "EFRIS Sales Invoice".
 
 ---
+## ** How To Create Items
+![single_uom_item](https://github.com/user-attachments/assets/42bcfe32-dc0a-4477-8bf8-1f3c95dca7d4)
 
 ### **7. Monitor EFRIS Logs**
 
@@ -155,7 +157,7 @@ Follow these quick steps to configure your ERPNext instance with the Uganda Comp
 - Configure purchasing or selling in any EFRIS-configured item UOM. Example: Configure an item such as "Sugar" with two UOMs:  
   - "Kilograms (KG)" for procurement  
   - "Packets (PKT)" for sales  
-
+## ** 
 ---
 
 ## **Frequently Asked Questions**
