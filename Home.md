@@ -83,6 +83,9 @@ Follow these quick steps to configure your ERPNext instance with the Uganda Comp
 - EFRIS sales are made from EFRIS warehouses.
 
 ---
+### **Configuring E Invoicing Settings**
+
+![configuringEInvoiceSettings](https://github.com/user-attachments/assets/397dafbc-8526-48bb-b9c5-571d2a85c220)
 
 ### **6. Create Customer, Item, Purchase Item, and Make a Sale!**
 
