@@ -3,7 +3,7 @@ Welcome to the Uganda Compliance App Documentation. This guide will help Ugandan
 
 **Introduction**
 The **Uganda Compliance App** simplifies VAT compliance for businesses operating in Uganda by integrating ERPNext directly with the **EFRIS**. This app ensures real-time compliance with Uganda Revenue Authority (URA) regulations through automated invoicing, stock management, and seamless data synchronization.
-
+---
 ## **Highlights**
 - Multi-company EFRIS Integration  
 - Automatic Tax Template Generation  
@@ -21,7 +21,7 @@ The **Uganda Compliance App** simplifies VAT compliance for businesses operating
 - Support for multi-currency transactions (UGX, USD, CNY, EURO, GBP)
 - Request/Response Logging
 
-
+---
 ## **Getting Started with EFRIS**
 Follow these quick steps to configure your ERPNext instance with the Uganda Compliance App for EFRIS integration.
 
