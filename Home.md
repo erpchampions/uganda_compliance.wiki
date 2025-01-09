@@ -85,7 +85,7 @@ Follow these quick steps to configure your ERPNext instance with the Uganda Comp
 ---
 ### **Configuring E Invoicing Settings**
 
-/home/ecl/Videos/Screencasts/einvoicesettings.mp4
+
 
 ### **6. Create Customer, Item, Purchase Item, and Make a Sale!**
 
