@@ -176,3 +176,4 @@ Follow these quick steps to configure your ERPNext instance with the Uganda Comp
 *Answer*: Open sheet *Goods_Services_Details v2.xlsx* under the *Downloads* section of this site: [https://efristest.ura.go.ug/efrissite/canvas/site_index](https://efristest.ura.go.ug/efrissite/canvas/site_index)  
 
 **3. After installation, I don't have EFRIS codes on UOM or Currency doctypes.**  
+*Answer*: Perform `bench migrate` on the site and check again
