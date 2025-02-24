@@ -1,6 +1,6 @@
 # Uganda Compliance App
 - [About](uganda_compliance_app/About)
-## EFRIS
+## EFRIS Integration
 
 - [Introduction](uganda_compliance_app/efris/introduction)
 - [Getting Started with EFRIS](uganda_compliance_app/efris/getting_started)
