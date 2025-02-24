@@ -7,10 +7,10 @@
 </details>
 
 <details>
-  <summary>🏗️ Architecture</summary>
+  <summary>🏗️ Uganda Compliance</summary>
 
-- [System Overview](System-Overview)
-- [Current Environment Identifier](Current-Environment-Identifier)
+- [Introduction](System-Overview)
+- [Highlights](Current-Environment-Identifier)
 </details>
 
 <details>
@@ -22,9 +22,9 @@
 </details>
 
 <details>
-  <summary>📊 Dashboard and Reports</summary>
+  <summary>📊 Getting Started with EFRIS</summary>
 
-- [Dashboard Overview](Dashboard-Overview)
+- [Prerequisites](Dashboard-Overview)
 - [Key Reports](Key-Reports)
 </details>
 
