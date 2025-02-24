@@ -1,7 +1,7 @@
 # **Uganda Compliance App**
 
 <details>
-  <summary>🏠 Home</summary>
+  <summary>🏠 Uganda Compliance App</summary>
 
 - [Home](Home)
 </details>
