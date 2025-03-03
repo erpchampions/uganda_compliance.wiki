@@ -43,8 +43,7 @@ Create Customer, Item, Purchase Item, and Make a Sale!
 </details>
 <details>
 <summary>Key Integrated Services & Features </summary>
-## **Key Integrated Services & Features**
-<details>
+
 - [Company Configuration](Company-Configuration)
 
 - [Sandbox / Live Mode](Sandbox-Live-Mode)
