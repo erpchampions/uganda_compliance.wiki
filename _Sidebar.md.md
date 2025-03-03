@@ -20,14 +20,13 @@
 
 - [Getting Started with EFRIS](Getting-Started-with-EFRIS)
 
-- [Set up Company](Set up Company)
+- [Set up Company](Set-up-Company)
 
 - [Configure E Invoicing Settings](Configure-E-Invoicing-Settings)
 
 - [Verify Tax Templates & EFRIS Commodity Codes](Verify-Tax-Templates-EFRIS-Commodity-Codes)
 
 - [EFRIS Currency Codes and EFRIS UOM Codes](EFRIS-Currency-Codes-and-EFRIS-UOM-Codes)
-
 </details>
 
 <details>
