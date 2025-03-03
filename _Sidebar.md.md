@@ -14,26 +14,23 @@
 </details>
 
 <details>
-  <summary>🛠️ Customisations</summary>
+  <summary>🛠️ Getting Started with EFRI</summary>
 
-- [ERPNext Customizations](ERPNext-Customizations)
-- [Workflows](Workflows)
-- [User Permissions](User-Permissions)
+- [Getting Started with EFRIS](Getting Started with EFRIS)
+- [Set up Company](Set up Company)
+- [Configure E Invoicing Settings](Configure E Invoicing Settings)
+- [Verify Tax Templates & EFRIS Commodity Codes](Verify Tax Templates & EFRIS Commodity Codes)
+- [EFRIS Currency Codes and EFRIS UOM Codes](EFRIS Currency Codes and EFRIS UOM Codes)
 </details>
 
 <details>
-  <summary>📊 Getting Started with EFRIS</summary>
-
-- [Prerequisites](Dashboard-Overview)
-- [Key Reports](Key-Reports)
-</details>
-
-<details>
-  <summary>📄 Doctypes</summary>
-
-- [Getting Started with EFRIS](Getting-Started-with-EFRIS)
-- [Configuring E Invoicing Settings](Configuring-E-Invoicing-Settings)
-- [How To Create Items](How-To-Create-Items)
+<summary>
+Create Customer, Item, Purchase Item, and Make a Sale!
+</summary>
+- [Create Customer](Create Customer)
+- [Configure Item](Configure Item)
+- [Purchase Item](Purchase Item)
+- [Make a Sale](Make a Sale)
 </details>
 
 <details>
