@@ -31,6 +31,7 @@
 <summary>
 Create Customer, Item, Purchase Item, and Make a Sale!
 </summary>
+
 - [Create Customer](Create-Customer)
 
 - [Configure Item](Configure-Item)
