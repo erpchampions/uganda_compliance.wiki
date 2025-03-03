@@ -13,7 +13,7 @@ Welcome to the Uganda Compliance App Documentation. This guide will help Ugandan
 
 ### **Prerequisites:**
 - **1. Set up Company**
-- **2. **2. Configure E Invoicing Settings:**
+- **2. Configure E Invoicing Settings:**
 - **3. Verify Tax Templates & EFRIS Commodity Codes:**
 - **4. EFRIS Currency Codes and EFRIS UOM Codes**
 - **5. Choose one or more EFRIS Warehouse(s)**
