@@ -18,7 +18,7 @@
 
 - [Getting Started with EFRIS](Getting Started with EFRIS)
 
-- [Introduction](System-Overview)
+- [Getting Started with EFRIS](Getting Started with EFRIS)
 
 - [Set up Company](Set up Company)
 
