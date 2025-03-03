@@ -1,0 +1,2 @@
+  Register **EFRIS** Device and Thumbprint in TEST-Portal. Follow documentation Step by step guide for **EFRIS** device and thumbprint registration (TEST).pdf under Downloads section of this page: [efris](https://efristest.ura.go.ug/efrissite/canvas/site_index)
+    Result should be a virtual Device Number and a Private Key file.
