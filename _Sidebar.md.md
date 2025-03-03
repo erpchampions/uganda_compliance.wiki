@@ -15,8 +15,7 @@
 
 <details>
   <summary>🛠️ Getting Started with EFRI</summary>
-
-- [Getting Started with EFRIS](Getting Started with EFRIS)
+* [Getting Started with EFRIS](Getting Started with EFRIS)
 - [Set up Company](Set up Company)
 
 - [Configure E Invoicing Settings](Configure E Invoicing Settings)
