@@ -5,7 +5,7 @@ Welcome to the Uganda Compliance App Documentation. This guide will help Ugandan
 ## [**Introduction**](introduction)
 
 ---
-[**Highlights**](highlights)
+## [**Highlights**](highlights)
 
 ---
 
