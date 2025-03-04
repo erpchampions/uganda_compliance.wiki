@@ -11,7 +11,7 @@ Welcome to the Uganda Compliance App Documentation. This guide will help Ugandan
 
 ---
 
-### [**Prerequisites:**]
+### **Prerequisites:**
 
 [**1. Set up Company**](Set-up-Company)
 
