@@ -3,45 +3,45 @@
 Welcome to the Uganda Compliance App Documentation. This guide will help Ugandan Businesses using ERPNext to utilize the app and achieve seamless compliance with local regulatory requirements, starting with the Electronic Fiscal Receipting and Invoicing Solution (EFRIS).
 
 ---
-[## **Highlights**](highlights)
+[**Highlights**](highlights)
 
 ---
 
-## **Getting Started with EFRIS**
+## [**Getting Started with EFRIS**]
 
 ---
 
-### **Prerequisites:**
+### [**Prerequisites:**]
 
-**1. Set up Company**
+[**1. Set up Company**]
 
-**2. Configure E Invoicing Settings:**
+[**2. Configure E Invoicing Settings:**]
 
-**3. Verify Tax Templates & EFRIS Commodity Codes:**
+[**3. Verify Tax Templates & EFRIS Commodity Codes:**]
 
-**4. EFRIS Currency Codes and EFRIS UOM Codes**
+[**4. EFRIS Currency Codes and EFRIS UOM Codes**]
 
-**5. Choose one or more EFRIS Warehouse(s)**
+[**5. Choose one or more EFRIS Warehouse(s)**]
 
-**6. Create Customer, Item, Purchase Item, and Make a Sale!**
+[**6. Create Customer, Item, Purchase Item, and Make a Sale!**]
 
 ---
 
 ## **Key Integrated Services & Features**
 
-**1. Company Configuration**
+[**1. Company Configuration**]
 
-**2. Sandbox / Live Mode**
+[**2. Sandbox / Live Mode**]
 
-**3. Tax Account, Sales/Purchase Tax, and Item Tax Template Configuration**
+[**3. Tax Account, Sales/Purchase Tax, and Item Tax Template Configuration**]
 
-**4. Customer Configuration**
+[**4. Customer Configuration**](Customer-Configuration)
 
-**5. Goods / Item Configuration**
+[**5. Goods / Item Configuration**](Goods-Item-Configuration)
 
 ---
 
-## **Frequently Asked Questions**
+## [**Frequently Asked Questions**](FAQs)
 
  **1. Does the app support EFRIS Offline-Mode?**  
 
