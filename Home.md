@@ -7,33 +7,33 @@ Welcome to the Uganda Compliance App Documentation. This guide will help Ugandan
 
 ---
 
-## [**Getting Started with EFRIS**]
+## [**Getting Started with EFRIS**](Getting-Started-with-EFRIS)
 
 ---
 
 ### [**Prerequisites:**]
 
-[**1. Set up Company**]
+[**1. Set up Company**](Set-up-Company)
 
-[**2. Configure E Invoicing Settings:**]
+[**2. Configure E Invoicing Settings:**](Configure-E-Invoicing-Settings)
 
-[**3. Verify Tax Templates & EFRIS Commodity Codes:**]
+[**3. Verify Tax Templates & EFRIS Commodity Codes:**](Verify-Tax-Templates-EFRIS-Commodity-Codes)
 
-[**4. EFRIS Currency Codes and EFRIS UOM Codes**]
+[**4. EFRIS Currency Codes and EFRIS UOM Codes**](EFRIS-Currency-Codes-and-EFRIS-UOM-Codes)
 
-[**5. Choose one or more EFRIS Warehouse(s)**]
+**5. Choose one or more EFRIS Warehouse(s)**
 
-[**6. Create Customer, Item, Purchase Item, and Make a Sale!**]
+**6. Create Customer, Item, Purchase Item, and Make a Sale!**
 
 ---
 
 ## **Key Integrated Services & Features**
 
-[**1. Company Configuration**]
+[**1. Company Configuration**](Company-Configuration)
 
-[**2. Sandbox / Live Mode**]
+[**2. Sandbox / Live Mode**](Sandbox-Live-Mode)
 
-[**3. Tax Account, Sales/Purchase Tax, and Item Tax Template Configuration**]
+[**3. Tax Account, Sales/Purchase Tax, and Item Tax Template Configuration**](configurations)
 
 [**4. Customer Configuration**](Customer-Configuration)
 
@@ -41,7 +41,7 @@ Welcome to the Uganda Compliance App Documentation. This guide will help Ugandan
 
 ---
 
-## [**Frequently Asked Questions**](FAQs)
+## [**Frequently Asked Questions**](FAQ)
 
  **1. Does the app support EFRIS Offline-Mode?**  
 
