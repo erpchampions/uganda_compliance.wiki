@@ -28,3 +28,13 @@
 - If special or non-standard ERPNext UOMs are used, EFRIS UOM Codes must be set manually.
 
 ---
+**Verify EFRIS Currency Codes**
+
+![efris_currency_code](https://github.com/user-attachments/assets/0f44b37a-378e-4f49-a05f-9d481747a658)
+
+---
+
+ **Verify EFRIS UOM Codes**
+
+
+![uom_codes](https://github.com/user-attachments/assets/8d173322-1c1f-4604-af3b-819bb66e6eb8)
