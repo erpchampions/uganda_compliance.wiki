@@ -9,8 +9,8 @@
 <details>
   <summary>🏗️ Uganda Compliance</summary>
 
-- [Introduction](System-Overview)
-- [Highlights](Current-Environment-Identifier)
+- [Introduction](introduction)
+- [Highlights](highlights)
 </details>
 
 <details>
