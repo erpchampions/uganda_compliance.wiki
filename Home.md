@@ -54,7 +54,17 @@ Follow these quick steps to configure your ERPNext instance with the Uganda Comp
 
 [**3. Verify Tax Templates & EFRIS Commodity Codes:**](Verify-Tax-Templates-EFRIS-Commodity-Codes)
 
+* Confirm newly created item tax templates: Standard Rated (18%), Zero Rated (0%), and Exempt (-)
+* Check that you have the EFRIS Commodity Codes you need. New ones can be added manually.
+* Check that your EFRIS Commodity Codes have an E Tax Category for one of the item tax templates above.
+
+
 [**4. EFRIS Currency Codes and EFRIS UOM Codes**](EFRIS-Currency-Codes-and-EFRIS-UOM-Codes)
+
+    * Enable the EFRIS Warehouse Flag on warehouses that will receive or issue EFRIS stock.
+    * Any stock received into transferred this warehouse triggers EFRIS stock-in.
+    * EFRIS sales are made from EFRIS warehouses.
+
 
 **5. Choose one or more EFRIS Warehouse(s)**
 
