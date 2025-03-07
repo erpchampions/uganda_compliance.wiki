@@ -68,7 +68,7 @@ Follow these quick steps to configure your ERPNext instance with the Uganda Comp
 
 **5. Choose one or more EFRIS Warehouse(s)**
 
-**6. [Create Customer](Create-Customer), [Item](Configure-Item), [Purchase Item](Purchase-Item), and Make a Sale! [details](Make-a-Sale)**
+**6. [Create Customer](Create-Customer), [Item](Configure-Item), [Purchase Item](Purchase-Item), and Make a Sale! [@_more_](Make-a-Sale)**
 
 ---
 
