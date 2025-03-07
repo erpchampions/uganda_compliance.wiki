@@ -76,13 +76,49 @@ Follow these quick steps to configure your ERPNext instance with the Uganda Comp
 
 [**1. Company Configuration**](Company-Configuration)
 
+* Fetch key EFRIS Company details such as Address and Contact Email from URA with either Tax ID (TIN) or
+* Business Registration Number (BRN).
+* Save these details in ERPNext (via Company Master doctype).
+
 [**2. Sandbox / Live Mode**](Sandbox-Live-Mode)
+
+* Integrate with EFRIS TEST-Portal or LIVE portals (via new E Invoicing Settings doctype).
+* Support for multiple companies, each with its own EFRIS account.
 
 [**3. Tax Account, Sales/Purchase Tax, and Item Tax Template Configuration**](configurations)
 
+    * Tax Templates are automatically generated during the E Invoicing Setup:
+        * _EFRIS Sales Tax_ - Sales Taxes & Charges template. Will be defaulted during sales
+        * _EFRIS Purchase Tax_ - Purchase Taxes & Charges template. Will be defaulted during Purchases.
+        * _EFRIS Standard Rated (18%)_ - Item Tax Template for Standard-rated goods.
+        * _EFRIS Zero Rated (0%)_ - Item Tax Template for Zero-rated goods.
+        * _EFRIS Exempt (-) _- Item Tax Template for Exempt goods.
+    * Each item tax template is mapped to specific EFRIS Commodity Codes.
+    * During Item Creation, the Item Tax Template is auto-selected based on EFRIS Commodity Code.
+    * If a company already has appropriate Tax Templates, they can be manually configured for use.
+
 [**4. Customer Configuration**](Customer-Configuration)
 
+    * Fetch customer details such as Legal Business Name, Address, and Contact Email from URA using:
+        * Business Registration Number (BRN) for B2B transactions
+        * National Identification Number (NIN) for B2C transactions
+        * Tax ID (TIN) for B2B or B2C transactions
+    * Save these details into the Customer Doctype in ERPNext.
+
+
 [**5. Goods / Item Configuration**](Goods-Item-Configuration)
+
+    * Create or modify goods/services in ERPNext and sync automatically with EFRIS.
+    * Set EFRIS Item, Commodity Code - Item Tax Template is auto-set.
+    * Missing EFRIS Commodity Codes can be manually added by the business during the setup.
+    * EFRIS Goods/Services are unique to each Company/Seller:
+        * In a multi-company setup, separate ERPNext items must be created for each company.
+    * Default item currency is UGX for purchase and sale of goods/services and matches the company currency.
+    * The app supports all currencies currently supported by EFRIS, including** UGX, USD, CNY, EURO,** and GBP.
+    * Multiple Units of Measure (UOM) are supported.
+    * Configure purchasing or selling in any EFRIS-configured item UOM. Example: Configure an item such as "Sugar" with two UOMs:
+        * "Kilograms (KG)" for procurement
+        * "Packets (PKT)" for sales
 
 ---
 
