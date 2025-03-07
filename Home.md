@@ -61,9 +61,9 @@ Follow these quick steps to configure your ERPNext instance with the Uganda Comp
 
 [**4. EFRIS Currency Codes and EFRIS UOM Codes**](EFRIS-Currency-Codes-and-EFRIS-UOM-Codes)
 
-    * Enable the EFRIS Warehouse Flag on warehouses that will receive or issue EFRIS stock.
-    * Any stock received into transferred this warehouse triggers EFRIS stock-in.
-    * EFRIS sales are made from EFRIS warehouses.
+ * Enable the EFRIS Warehouse Flag on warehouses that will receive or issue EFRIS stock.
+ * Any stock received into transferred this warehouse triggers EFRIS stock-in.
+ * EFRIS sales are made from EFRIS warehouses.
 
 
 **5. Choose one or more EFRIS Warehouse(s)**
