@@ -125,6 +125,7 @@ Follow these quick steps to configure your ERPNext instance with the Uganda Comp
 ## [**Frequently Asked Questions**](FAQ)
 
  **1. Does the app support EFRIS Offline-Mode?** 
+
 _Answer_: No. Online-Mode only. 
 
  **2. After app installation, I don't have the EFRIS Commodity Codes I need. Where can I get them?**  
