@@ -29,13 +29,28 @@ The Uganda Compliance App simplifies VAT compliance for businesses operating in 
 
 ## [**Getting Started with EFRIS**](Getting-Started-with-EFRIS)
 
----
+Follow these quick steps to configure your ERPNext instance with the Uganda Compliance App for EFRIS integration.
 
-### **Prerequisites:**
+**Prerequisites:**
+
+ * Register EFRIS Device and Thumbprint in TEST-Portal. Follow documentation Step by step guide for EFRIS device and thumbprint registration (TEST).pdf under Downloads section of this page: https://efristest.ura.go.ug/efrissite/canvas/site_index
+ * Result should be a virtual Device Number and a Private Key file.
+
 
 [**1. Set up Company**](Set-up-Company)
+* Add VAT-TIN (Tax ID) and EFRIS contact Email in the Company Master.
 
 [**2. Configure E Invoicing Settings:**](Configure-E-Invoicing-Settings)
+
+ * Enable Integration.
+* Select E Company.
+* Enter URA Device No
+* Set path to Private Key file. Default mode is Sandbox.
+* Set the password of the Private Key
+* Save and Test connection. Ensure status is Green before proceeding.
+* _Optional:_ Set Tax Accounts (Output VAT and Input VAT) and save.
+* EFRIS Tax templates will be auto-created with your Tax Accounts - i.e. Sales/Purchases Tax & Charges and Item Tax Templates
+
 
 [**3. Verify Tax Templates & EFRIS Commodity Codes:**](Verify-Tax-Templates-EFRIS-Commodity-Codes)
 
