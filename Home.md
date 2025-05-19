@@ -1,13 +1,20 @@
 # Uganda Compliance
 
 Welcome to the Uganda Compliance App Documentation. This guide will help Ugandan Businesses using ERPNext to utilize the app and achieve seamless compliance with local regulatory requirements, starting with the Electronic Fiscal Receipting and Invoicing Solution (EFRIS).
+## [**Modules/Roadmap**](modules)
+* EFRIS - VAT Tax Compliance
+* Income-Tax - Income Tax compliance (Future)
+* CSF-UG - Country-Specific Functionality for Uganda - besides Tax Compliance (Future)
 
-## [**Introduction**](introduction)
+## [**Introduction - EFRIS Module**](introduction)
 
-The Uganda Compliance App simplifies VAT compliance for businesses operating in Uganda by integrating ERPNext directly with the EFRIS. This app ensures real-time compliance with Uganda Revenue Authority (URA) regulations through automated invoicing, stock management, and seamless data synchronization.
+The Uganda Compliance App connects ERPNext directly to Uganda Revenue Authority's EFRIS system, helping businesses meet mandatory VAT tax requirements without hassle. The app allows users to work directly within ERPNext while keeping the EFRIS portal synchronized or updated.
+
+The EFRIS module of the app includes features needed for full EFRIS compliance for most companies. Basic operations include Goods/Service Configuration, Inventory Management and Invoice/Credit Note Issuing.
+
 
 ---
-## [**Highlights**](highlights)
+## [**Highlights - EFRIS Module**](highlights)
 * Configure Goods & Services in ERPNext and keep them synchronized with EFRIS
 
 * Manage Inventory - add new stock or adjust stock in ERPNext via local purchase or import (Purchase Request/Stock Entry/Stock Reconciliation)
@@ -84,11 +91,11 @@ Follow these quick steps to configure your ERPNext instance with the Uganda Comp
 
 ---
 
-## **Key Integrated Services & Features**
+## **Key Integrated EFRIS Services & Features**
 
 [**1. Company Configuration**](Company-Configuration)
 
-* Fetch key EFRIS Company details such as Address and Contact Email from URA with either Tax ID (TIN) or
+* Fetch EFRIS Company details such as Address and Contact Email from URA with either Tax ID (TIN) or
 * Business Registration Number (BRN).
 * Save these details in ERPNext (via Company Master doctype).
 
