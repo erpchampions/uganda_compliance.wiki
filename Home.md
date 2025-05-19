@@ -8,21 +8,33 @@ The Uganda Compliance App simplifies VAT compliance for businesses operating in 
 
 ---
 ## [**Highlights**](highlights)
-* Multi-company EFRIS Integration
-* Automatic Tax Template Generation
-* EFRIS Commodity Code Mapping
-* Company & Customer Synchronization with EFRIS
-* Goods & Services Synchronization with EFRIS
-* Multi-Currency & Multi-UOM Support
-* Stock-in / Stock Adjustments
-* E-Invoicing, including Item-level Discounts
-* EFRIS Invoice Synchronization - e.g. Data sources **EFD** or Portal
-* Payment Mode Support (e.g. Credit, Cash, Cheque, SWIFT Transfer, Mobile Money)
-* POS Awesome Integration
-* EFRIS Sales Invoice / POS Invoice Print Formats
-* Credit Note Management
-* Support for multi-currency transactions (UGX, USD, CNY, EURO, GBP)
-* Request/Response Logging
+* Configure Goods & Services in ERPNext and keep them synchronized with EFRIS
+
+* Manage Inventory - add new stock or adjust stock in ERPNext via local purchase or import (Purchase Request/Stock Entry/Stock Reconciliation)
+
+* Issue & Print EFRIS Invoice with FDN, QR Code, and Antifake Code.
+
+* Issue Credit notes for returns or adjustments
+
+* Fetch Company or Customer data from EFRIS
+
+* Generate Tax Templates automatically based on URA requirements
+
+* Register the various invoice payment modes used (Credit, Cash, Cheque, SWIFT, Mobile Money)
+
+* Support for multiple currencies - purchase or sell in UGX, USD, CNY, EURO, GBP (as currently supported by EFRIS)
+
+* Support for multiple units of measurement (UOM) when purchasing or selling
+
+* Set up and track multiple EFRIS companies/businesses under one site or ERPNext installation
+
+* Seamlessly work with POS Awesome for retail operations
+
+* Document Print format for EFRIS invoices and POS receipts
+
+* Fetch Invoices from EFRIS to ERPNext - sold from multiple sources e.g. EFD devices or the online portal
+
+* Comprehensive request/response logging for troubleshooting
 
 
 ---
