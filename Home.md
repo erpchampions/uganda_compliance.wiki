@@ -19,7 +19,7 @@ The EFRIS module of the app includes features needed for full EFRIS compliance f
 
 * Manage Inventory - add new stock or adjust stock in ERPNext via local purchase or import (Purchase Request/Stock Entry/Stock Reconciliation)
 
-* Issue & Print EFRIS Invoice with FDN, QR Code, and Antifake Code.
+* Issue & Print compliant invoices with all required EFRIS elements (FDN, QR Code, Antifake Code) using custom print formats for both standard invoices and POS receipts
 
 * Issue Credit notes for returns or adjustments
 
@@ -37,10 +37,7 @@ The EFRIS module of the app includes features needed for full EFRIS compliance f
 
 * Seamlessly work with POS Awesome for retail operations
 
-* Document Print format for EFRIS invoices and POS receipts
-
-* Fetch Invoices from EFRIS to ERPNext - sold from multiple sources e.g. EFD devices or the online portal
-
+* 2-Way synchronization between EFRIS and ERPNext allowing users to maintain accurate records across multiple sales channels (EFD devices, online portal, ERPNext)
 * Comprehensive request/response logging for troubleshooting
 
 
